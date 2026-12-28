@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Digitalt undervisningsmateriale til gastronomer: Dansk som andetsprog med temaer, tekster og opgaver." />
+    <meta name="theme-color" content="#0f1b24" />
+        <script>
+      /* GitHub Pages: mapper uden trailing slash - <base> + replaceState retter relative URL'er uden ekstra page load (mindre flicker). */
+      (function () {
+        if (location.protocol !== "http:" && location.protocol !== "https:") return;
+        var p = location.pathname;
+        if (p.endsWith("/")) return;
+        var last = p.slice(p.lastIndexOf("/") + 1);
+        if (!last || last.indexOf(".") !== -1) return;
+        var withSlash = p + "/";
+        var b = document.createElement("base");
+        b.href = location.origin + withSlash;
+        document.head.insertBefore(b, document.head.firstChild);
+        history.replaceState(null, "", withSlash + location.search + location.hash);
+      })();
+    </script>
+    <link rel="preload" href="Baggrundsbillede.png" as="image" fetchpriority="high" />
+    <title>Dansk som andetsprog for gastronomer</title>
+    <style id="critical-bg-cover">
+      html::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background-color: #0f1b24;
+        background-image: url("Baggrundsbillede.png");
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        pointer-events: none;
+
+      }
+      
+      html::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: 1;
+        background: linear-gradient(
+          rgba(30, 144, 255, 0.08),
+          rgba(30, 144, 255, 0.08)
+        );
+        pointer-events: none;
+      }
+      html {
+        margin: 0;
+        min-height: 100%;
+        overflow-y: scroll;
+        scrollbar-gutter: stable;
+        background: #0f1b24;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: transparent;
+        font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+        color: #fff;
+        position: relative;
+        z-index: 2;
+      }
+      .page-shell {
+        position: relative;
+        z-index: 1;
+        min-height: 100vh;
+        padding: 2rem;
+      }
+
+      .content {
+        position: relative;
+        z-index: 1;
+        min-height: 50vh;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem 3rem;
+      }
+
+      .content-card {
+        background: rgba(0, 0, 0, 0.25);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 12px;
+        padding: 2rem;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      }
+
+      .page-title {
+        margin: 0 0 1rem;
+        font-size: clamp(2rem, 3.5vw, 3.2rem);
+        font-weight: 700;
+        text-align: center;
+        color: #fff;
+      }
+
+      .categories {
+        list-style: none;
+        padding: 0;
+        margin: 2rem 0 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.25rem;
+      }
+
+      .categories li {
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 8px;
+        padding: 0.75rem 1rem;
+        font-weight: 600;
+        text-align: center;
+        color: #fff;
+      }
+
+      .category-link {
+        color: inherit;
+        text-decoration: none;
+        display: block;
+      }
+
+      .category-link:focus,
+      .category-link:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 700px) {
+        .content {
+          padding: 2rem 1rem 2rem;
+        }
+
+        .content-card {
+          padding: 1.5rem;
+        }
+
+        .categories {
+          margin-top: 2.5rem;
+        }
+      }
+    </style>
+    <style id="ai-site-note">
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+      .page-shell {
+        flex: 1 0 auto;
+        min-height: 0;
+      }
+      .page-shell:has(> .overlay) {
+        display: flex;
+        flex-direction: column;
+      }
+      .overlay {
+        flex: 1 0 auto;
+        min-height: 0;
+      }
+      .ai-site-note {
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        padding: 0.55rem 1.25rem 0.85rem;
+        text-align: center;
+        color: rgba(255, 255, 255, 0.58);
+        font-size: 0.75rem;
+        font-weight: 400;
+        line-height: 1.45;
+        letter-spacing: 0.01em;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+      }
+      .ai-site-note p {
+        margin: 0 auto;
+        max-width: 48rem;
+        color: inherit;
+        font-size: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+        text-shadow: inherit;
+      }
+    </style>
+  </head>
+
+  <body>
+<div class="page-shell">
+      <main class="content">
+        <section class="content-card">
+          <h1 class="page-title">Dansk som andetsprog for gastronomer</h1>
+
+          <ul class="categories">
+            <li><a class="category-link" href="broed/index.html">Brødbagning</a></li>
+            <li><a class="category-link" href="drikkevarer/index.html">Drikkevarer</a></li>
+            <li><a class="category-link" href="fisk/index.html">Fisk</a></li>
+            <li><a class="category-link" href="frugter/index.html">Frugter</a></li>
+            <li><a class="category-link" href="groentsager/index.html">Grøntsager</a></li>
+            <li><a class="category-link" href="hygiejne/index.html">Hygiejne</a></li>
+            <li><a class="category-link" href="koed/index.html">Kød</a></li>
+            <li><a class="category-link" href="Krydderurter%20og%20krydderurter/index.html">Krydderier og krydderurter</a></li>
+            <li><a class="category-link" href="kokkenting/index.html">Køkkenting</a></li>
+            <li><a class="category-link" href="mejeriprodukter/index.html">Mejeriprodukter</a></li>
+            <li><a class="category-link" href="middagsretter/index.html">Middagsretter</a></li>
+            <li><a class="category-link" href="soede-sager/index.html">Søde sager</a></li>
+            <li><a class="category-link" href="torvarer/index.html">Tørvarer</a></li>
+            <li><a class="category-link" href="aeg/index.html">Æg</a></li>
+            <li><a class="category-link" href="udtale/index.html">Udtale</a></li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <footer class="ai-site-note">
+      <p>Hjemmesidens tekster er genereret ved hjælp af kunstig intelligens. Hjemmesiden er programmeret med assistance fra AI-værktøjet Cursor.</p>
+    </footer>
+  </body>
+</html>
